@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f5f8">
+<title>Mega Menu UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>MEGA MENU UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="demo basic-demo">
+    <h2>BASIC MEGA MENU</h2>
+    <div class="basic-wrap">
+      <nav class="basic-nav" aria-label="Basic main navigation">
+        <a href="#home">Home</a>
+        <button class="basic-trigger is-open" type="button" aria-expanded="true" aria-controls="basicMega">Products <span>⌃</span></button>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="basic-mega mega-panel" id="basicMega">
+        <div class="basic-column">
+          <h3>Men</h3><a href="#men-tshirts">T-Shirts</a><a href="#men-jeans">Jeans</a><a href="#men-shoes">Shoes</a>
+        </div>
+        <div class="basic-column">
+          <h3>Women</h3><a href="#women-dresses">Dresses</a><a href="#women-tops">Tops</a><a href="#women-bags">Bags</a>
+        </div>
+        <div class="basic-column">
+          <h3>Accessories</h3><a href="#watches">Watches</a><a href="#sunglasses">Sunglasses</a><a href="#belts">Belts</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="follow">FOLLOW FOR MORE UI INSPIRATION</div>
+
+  <section class="demo premium-demo">
+    <h2>PREMIUM MEGA MENU</h2>
+    <div class="premium-wrap">
+      <nav class="premium-nav" aria-label="Premium main navigation">
+        <a href="#home">Home</a>
+        <button class="premium-trigger active" type="button" aria-expanded="true" aria-controls="premiumMega">Products <span>⌃</span></button>
+        <a href="#collections">Collections</a>
+        <button class="offers-trigger" type="button">Offers <sup>NEW</sup></button>
+      </nav>
+      <div class="premium-mega mega-panel" id="premiumMega">
+        <aside class="feature-card">
+          <span class="feature-label">NEW COLLECTION</span>
+          <h3>Summer<br>Vibes 2024</h3>
+          <p>Latest styles for you<br>Stay cool, stay stylish.</p>
+          <a class="explore-button" href="#summer">Explore Now →</a>
+          <img src="assets/sneaker.svg" alt="White sneaker illustration">
+        </aside>
+
+        <section class="premium-category men-category">
+          <div class="category-title"><span class="category-icon">♙</span><strong>Men</strong></div>
+          <a href="#men-tshirts">T-Shirts</a><a href="#men-shirts">Shirts</a><a href="#men-jeans">Jeans</a><a href="#men-shoes">Shoes</a>
+          <a class="view-all" href="#men">View All →</a>
+        </section>
+        <section class="premium-category women-category">
+          <div class="category-title"><span class="category-icon">♧</span><strong>Women</strong></div>
+          <a href="#women-dresses">Dresses</a><a href="#women-tops">Tops</a><a href="#women-kurtis">Kurtis</a><a href="#women-bags">Bags</a>
+          <a class="view-all" href="#women">View All →</a>
+        </section>
+        <section class="premium-category accessories-category">
+          <div class="category-title"><span class="category-icon">◉</span><strong>Accessories</strong></div>
+          <a href="#watches">Watches</a><a href="#sunglasses">Sunglasses</a><a href="#belts">Belts</a><a href="#wallets">Wallets</a>
+          <a class="view-all" href="#accessories">View All →</a>
+        </section>
+
+        <aside class="special-column">
+          <h3>Special For You</h3>
+          <a class="special-card new-arrivals" href="#new-arrivals">
+            <span class="special-icon">✧</span><span><strong>New Arrivals <b>NEW</b></strong><small>Check out latest products</small></span><span class="chevron">›</span>
+          </a>
+          <a class="special-card best-sellers" href="#best-sellers">
+            <span class="special-icon">♧</span><span><strong>Best Sellers <b>HOT</b></strong><small>Most loved by our customers</small></span><span class="chevron">›</span>
+          </a>
+          <a class="special-card mega-sale" href="#mega-sale">
+            <span class="special-icon">▣</span><span><strong>Mega Sale <b>-50%</b></strong><small>Grab up to 50% off</small></span><span class="chevron">›</span>
+          </a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="code-panels" aria-label="Code excerpts visible in the video">
+    <article class="code-window">
+      <div class="code-head"><i></i><i></i><i></i><span>HTML</span></div>
+      <pre><code>&lt;div class="premium-mega-menu"&gt;
+  &lt;div class="premium-feature"&gt;&lt;/div&gt;
+  &lt;div class="premium-category"&gt;
+    &lt;div class="category-title"&gt;
+      &lt;span class="category-icon"&gt;&lt;/span&gt;
+      &lt;strong&gt;Men&lt;/strong&gt;
+    &lt;/div&gt;
+    &lt;a href="#"&gt;T-Shirts&lt;/a&gt;
+    &lt;!-- Menus --&gt;
+    &lt;a href="#" class="view-all"&gt;
+      View All →
+    &lt;/a&gt;
+  &lt;/div&gt;
+  &lt;div class="special-column"&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+    </article>
+    <article class="code-window">
+      <div class="code-head"><i></i><i></i><i></i><span>CSS</span></div>
+      <pre><code>.premium-category &gt; a:not(.view-all) {
+  display: block;
+  margin-bottom: 12px;
+  color: #717275;
+  font-size: 14px;
+}
+.special-card {
+  min-height: 64px;
+  margin-bottom: 7px;
+  padding: 9px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  border: 1px solid #e0e3ed;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: .25s ease;
+}</code></pre>
+    </article>
+    <article class="code-window js-window">
+      <div class="code-head"><i></i><i></i><i></i><span>JavaScript</span></div>
+      <pre><code>const btn = document.querySelector(".premium-product-btn");
+const menu = document.querySelector(".premium-mega-menu");
+btn.onclick = () =&gt; {
+  menu.classList.toggle("show");
+  btn.classList.toggle("active");
+};</code></pre>
+    </article>
+  </section>
+  <p class="interaction-status" id="interactionStatus" aria-live="polite"></p>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180">
+<defs><linearGradient id="shoe" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#c9cdd8"/></linearGradient></defs>
+<ellipse cx="151" cy="150" rx="112" ry="12" fill="#8b7da9" opacity=".2"/>
+<path d="M38 112c18-5 39-15 54-34l19-28c5-7 14-7 20 0l22 25c16 18 40 26 67 32 17 4 29 12 35 26 3 8-4 15-14 15H62c-23 0-38-9-38-21 0-8 5-12 14-15z" fill="url(#shoe)" stroke="#a8afbd" stroke-width="3"/>
+<path d="M36 132h220c-1 11-9 16-22 16H61c-15 0-23-5-25-16z" fill="#f8f9fc" stroke="#aeb4c2" stroke-width="2"/>
+<path d="M104 75l34 25m-43-13 31 24m-42-10 29 22" stroke="#8c9bb7" stroke-width="5" stroke-linecap="round"/>
+<path d="M158 84l28 23 27 9" stroke="#d7dbe4" stroke-width="8" fill="none"/>
+<path d="M119 53l15-8 19 21-19 8z" fill="#e8ebf2"/>
+</svg>
